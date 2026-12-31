@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-oxblood: #480612;
+  --color-oxblood-deep: #33040C;
+  --color-oxblood-soft: #5E0B1A;
+  --color-cream: #FDEED8;
+  --color-cream-soft: #FEF4E6;
+  --color-cream-deep: #F3DEC2;
+  --font-heading: "Faculty Glyphic", Georgia, "Times New Roman", serif;
+  --font-sans: "Alegreya Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Faculty Glyphic", Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #480612;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  background-color: #FDEED8;
+  color: #480612;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Crisp custom scrollbars for horizontal product carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

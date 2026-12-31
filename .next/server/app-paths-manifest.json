@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/body-care/page": "app/body-care/page.js",
+  "/about/page": "app/about/page.js",
+  "/checkout/page": "app/checkout/page.js",
+  "/cart/page": "app/cart/page.js",
+  "/healthcare/page": "app/healthcare/page.js",
+  "/collections/page": "app/collections/page.js",
+  "/journal/page": "app/journal/page.js",
+  "/collections/[category]/page": "app/collections/[category]/page.js",
+  "/journal/[slug]/page": "app/journal/[slug]/page.js",
+  "/legal/privacy/page": "app/legal/privacy/page.js",
+  "/orders/page": "app/orders/page.js",
+  "/legal/terms/page": "app/legal/terms/page.js",
+  "/wellness/page": "app/wellness/page.js",
+  "/skincare/page": "app/skincare/page.js",
+  "/products/[slug]/page": "app/products/[slug]/page.js",
+  "/wishlist/page": "app/wishlist/page.js",
+  "/page": "app/page.js"
+}

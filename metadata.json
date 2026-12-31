@@ -1,0 +1,6 @@
+{
+  "name": "Lowkey — Beauty & Wellness Essentials",
+  "description": "Thoughtfully curated skincare, healthcare, wellness, and body care essentials. Where advanced science meets the art of self-care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

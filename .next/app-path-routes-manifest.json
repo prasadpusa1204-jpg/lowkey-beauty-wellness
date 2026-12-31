@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/body-care/page": "/body-care",
+  "/about/page": "/about",
+  "/checkout/page": "/checkout",
+  "/cart/page": "/cart",
+  "/healthcare/page": "/healthcare",
+  "/collections/page": "/collections",
+  "/journal/page": "/journal",
+  "/collections/[category]/page": "/collections/[category]",
+  "/journal/[slug]/page": "/journal/[slug]",
+  "/legal/privacy/page": "/legal/privacy",
+  "/orders/page": "/orders",
+  "/legal/terms/page": "/legal/terms",
+  "/wellness/page": "/wellness",
+  "/skincare/page": "/skincare",
+  "/products/[slug]/page": "/products/[slug]",
+  "/wishlist/page": "/wishlist",
+  "/page": "/"
+}

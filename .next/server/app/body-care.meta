@@ -1,0 +1,17 @@
+{
+  "status": 307,
+  "headers": {
+    "location": "/collections/body-care",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/body-care/layout,_N_T_/body-care/page,_N_T_/body-care"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/3dd0d263f136f5125c4d80d60e8ee0e4172a1992e1847038c7de6e22d499c17c/$/body-care",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/body-care/page"
+    },
+    "isFallback": false
+  }
+}

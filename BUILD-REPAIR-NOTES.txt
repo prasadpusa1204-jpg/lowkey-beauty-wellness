@@ -1,0 +1,19 @@
+LOWKEY NEXT.JS BUILD REPAIR
+
+What was fixed:
+1. Kept the Next.js App Router in the project-root `app/` directory. The original `app/` -> `src/app/` move caused the wrapper imports to point at nonexistent `src/src/pages` paths.
+2. Fixed `src/components/Header.tsx`: it used `<NavLink>` without importing/defining NavLink, while importing `Link` from `next/link`. Replaced those tags with Next.js `Link` and supplied active-route classes based on `usePathname()`.
+
+How to run on Windows:
+1. Extract this ZIP to a fresh folder.
+2. Open PowerShell in that folder.
+3. Run:
+   npm install
+   Remove-Item -Recurse -Force .next -ErrorAction SilentlyContinue
+   npm run build
+   npm run dev
+
+Important:
+- Run `npm run build`, not `npm run built`.
+- Do not move the root `app` folder into `src/app`.
+- If a build still fails, share the complete first error from `npm run build`.

@@ -1,0 +1,17 @@
+{
+  "status": 307,
+  "headers": {
+    "location": "/collections/healthcare",
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/healthcare/layout,_N_T_/healthcare/page,_N_T_/healthcare"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/1982c3e604ef13ec8ae9a6b820fbbda39eea176c97b1d5e1767f340c277cd7cf/$/healthcare",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/healthcare/page"
+    },
+    "isFallback": false
+  }
+}
